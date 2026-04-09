@@ -1,0 +1,175 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+}
+
+h3{
+    color: yellow;
+}
+
+header{
+    margin-left: 20px;
+    margin-top: 110px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #3E5C76;
+}
+
+.navbar{
+    width: 100%;
+    background-color: #0D1321;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transition: 0.5s;
+    position: fixed;
+    top: 0px;
+    height: 100px;
+}
+
+.navbar:hover{
+    background-color: #748CAB;
+}
+
+img{
+    height: 300px;
+    width: 300px;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu li{
+    margin: 15px;
+    list-style-type: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.menu li:hover{
+    border-bottom: 5px solid #F0EBD8;
+}
+
+.sezione{
+    display: flex;
+    justify-content: space-around;
+    width: 60%;
+}
+
+.articoli{
+    margin: 10px;
+}
+
+.foto-articoli{
+   
+    border-radius: 5%;
+    
+}
+
+.button{
+    background-color: yellow;
+    height: 50px;
+    width: 120px;
+    border-radius: 20px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.text-button{
+    color: black;
+}
+
+.link-button{
+    text-decoration: none;
+}
+
+.button:hover{
+    background-color: white;
+}
+
+aside{
+    background-color: yellow;
+    border-radius: 20px;
+    height: 700px;
+    width: 700px;
+    margin-left: 70px;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+footer{
+    background-color: #F0EBD8;
+    height: 200px;
+    width: 100%;
+}
+
+main{
+    display: flex;
+}
+
+.torna-su{
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    z-index: 100;
+    background-color: grey;
+}
+
+
+
+
+/* MEDIA QUERY */
+
+@media screen and (max-width: 600px) {
+    .logo{
+        height: 50px;
+        width: 50px;
+    }
+
+    .menu li{
+        font-size: 10px;
+    }
+
+    .button{
+        height: 30px;
+        width: 100px;
+    }
+
+    .sezione{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    main{
+        display: block;
+    }
+
+    aside{
+        margin-left: 0px;
+    }
+}
+
